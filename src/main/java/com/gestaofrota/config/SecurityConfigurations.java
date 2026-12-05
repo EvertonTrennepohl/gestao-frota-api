@@ -70,7 +70,7 @@ public class SecurityConfigurations {
 		CorsConfiguration configuration = new CorsConfiguration();
 		configuration.setAllowedOrigins(List.of(
 				"http://localhost:4200",  // Libera o front-end Angular local
-				"https://controle-pneus-front.vercel.app")); // Libera as requisições da Vercel
+				"https://gestao-frota-concrepassos.vercel.app")); // Libera as requisições da Vercel
 		configuration.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
 		configuration.setAllowedHeaders(List.of("Authorization", "Content-Type", "Cache-Control"));
 		configuration.setAllowCredentials(true);
